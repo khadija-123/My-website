@@ -1,0 +1,21 @@
+/* Typography */
+h1, h2, h3 {
+  font-family: 'Georgia', serif;
+  color: #d16ba5;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+}
+
+mark {
+  background-color: #ffffcc;
+  padding: 2px 4px;
+}
+
+footer {
+  font-size: 14px;
+  color: #777;
+}

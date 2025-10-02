@@ -1,0 +1,34 @@
+/* Navigation hover transition */
+nav a {
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #d16ba5;
+}
+
+/* Button animation */
+input[type="submit"] {
+  background-color: #d16ba5;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: #7f78d2;
+  transform: scale(1.1);
+}
+
+/* Simple animation on header */
+h1 {
+  animation: fadeIn 2s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
